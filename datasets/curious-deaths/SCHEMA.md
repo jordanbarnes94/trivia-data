@@ -1,7 +1,7 @@
 # curious-deaths
 
 People and events from Wikipedia's lists of last words, lists of unusual
-deaths and list of inventors killed by their own invention, indexed by calendar day, covering up to and including the 20th century. Built 2026-10-06 from the pages below, with birth
+deaths and list of inventors killed by their own invention, indexed by calendar day, covering up to and including the 20th century. Built 2026-11-30 from the pages below, with birth
 dates from Wikidata (P569). Text is CC BY-SA 4.0, derived from Wikipedia.
 
 ## Query
